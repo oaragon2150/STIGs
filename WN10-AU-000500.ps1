@@ -42,7 +42,7 @@ Get-ItemProperty -Path $RegPath | Select-Object $ValueName
     PS C:\> .\__remediation_template(STIG-ID-WN10-AU-000500).ps1 
 #>
 
-# # Define registry path and value
+# Define registry path and value
 $RegPath  = "HKLM:\SOFTWARE\Policies\Microsoft\Windows\EventLog\Application"
 $ValueName = "MaxSize"
 $ValueData = 32768   # Decimal value
